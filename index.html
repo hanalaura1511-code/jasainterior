@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Interior Pekanbaru - Wujudkan Ruangan Impian Anda</title>
+    <meta name="description"
+        content="Jasa Desain Interior Profesional di Pekanbaru. Kami melayani pembuatan kitchen set, lemari, partisi, interior kantor, dan rumah dengan kualitas premium.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a1a1a',
+                        secondary: '#C5A059', // Gold/Luxury accent
+                        accent: '#f3f4f6',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Styles */
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-md shadow-sm" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif font-bold text-primary">
+                Interior<span class="text-secondary">Pku</span>.
+            </a>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-600 hover:text-secondary transition">Beranda</a>
+                <a href="#services" class="text-gray-600 hover:text-secondary transition">Layanan</a>
+                <a href="#portfolio" class="text-gray-600 hover:text-secondary transition">Portofolio</a>
+                <a href="#about" class="text-gray-600 hover:text-secondary transition">Tentang Kami</a>
+                <a href="#contact"
+                    class="px-5 py-2 bg-primary text-white rounded-full hover:bg-secondary transition duration-300 shadow-lg">Hubungi
+                    Kami</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-2xl text-primary">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center text-white px-6">
+        <div class="max-w-4xl animate-fade-in-up">
+            <p class="text-secondary font-medium tracking-widest mb-4 uppercase">Jasa Desain Interior Pekanbaru</p>
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6 leading-tight">
+                Wujudkan Interior <br> <span class="text-secondary">Impian Anda</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto">
+                Kami menghadirkan desain interior yang elegan, fungsional, dan berkualitas tinggi untuk rumah dan kantor
+                Anda di Pekanbaru.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#contact"
+                    class="px-8 py-4 bg-secondary text-white rounded-full font-semibold hover:bg-yellow-600 transition duration-300 shadow-xl transform hover:-translate-y-1">
+                    Konsultasi Gratis
+                </a>
+                <a href="#portfolio"
+                    class="px-8 py-4 bg-white/10 backdrop-blur-sm border border-white/30 text-white rounded-full font-semibold hover:bg-white hover:text-primary transition duration-300">
+                    Lihat Karya Kami
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-primary mb-4">Layanan Kami</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Solusi lengkap untuk kebutuhan interior Anda, mulai dari
+                    perencanaan hingga eksekusi.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div
+                    class="group p-8 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-2xl transition duration-300 border border-transparent hover:border-gray-100">
+                    <div
+                        class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-secondary transition duration-300">
+                        <i
+                            class="fas fa-home text-2xl text-secondary group-hover:text-white transition duration-300"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-primary">Interior Rumah</h3>
+                    <p class="text-gray-600 mb-4">Desain ruang tamu, kamar tidur, dan ruang keluarga yang nyaman dan
+                        estetik sesuai gaya Anda.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div
+                    class="group p-8 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-2xl transition duration-300 border border-transparent hover:border-gray-100">
+                    <div
+                        class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-secondary transition duration-300">
+                        <i
+                            class="fas fa-utensils text-2xl text-secondary group-hover:text-white transition duration-300"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-primary">Kitchen Set</h3>
+                    <p class="text-gray-600 mb-4">Pembuatan kitchen set custom dengan material berkualitas tinggi, anti
+                        rayap, dan finishing mewah.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div
+                    class="group p-8 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-2xl transition duration-300 border border-transparent hover:border-gray-100">
+                    <div
+                        class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-secondary transition duration-300">
+                        <i
+                            class="fas fa-building text-2xl text-secondary group-hover:text-white transition duration-300"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-primary">Interior Kantor</h3>
+                    <p class="text-gray-600 mb-4">Ciptakan suasana kerja yang produktif dan profesional dengan desain
+                        kantor yang modern.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-accent">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-4xl font-serif font-bold text-primary mb-4">Portofolio Terbaru</h2>
+                    <div class="w-24 h-1 bg-secondary"></div>
+                </div>
+                <a href="#"
+                    class="hidden md:inline-block text-secondary font-semibold hover:text-primary transition mt-4 md:mt-0">Lihat
+                    Semua Proyek <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800&auto=format&fit=crop"
+                        alt="Modern Living Room"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-secondary text-sm font-medium mb-2">Residential</span>
+                        <h3 class="text-white text-xl font-bold">Modern Living Room</h3>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=800&auto=format&fit=crop"
+                        alt="Minimalist Kitchen"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-secondary text-sm font-medium mb-2">Kitchen</span>
+                        <h3 class="text-white text-xl font-bold">Minimalist Kitchen Set</h3>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop"
+                        alt="Office Space"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-secondary text-sm font-medium mb-2">Office</span>
+                        <h3 class="text-white text-xl font-bold">Creative Office Space</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8 md:hidden">
+                <a href="#" class="text-secondary font-semibold hover:text-primary transition">Lihat Semua Proyek <i
+                        class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=1000&auto=format&fit=crop"
+                        alt="Interior Designer" class="rounded-2xl shadow-2xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-serif font-bold text-primary mb-6">Mengapa Memilih Kami?</h2>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Kami mengerti bahwa setiap ruangan memiliki cerita. Tim profesional kami berdedikasi untuk
+                        mewujudkan visi Anda menjadi kenyataan dengan sentuhan personal dan standar kualitas tertinggi.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div
+                                class="flex-shrink-0 w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center mt-1">
+                                <i class="fas fa-check text-secondary"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-primary">Desain Personal & Eksklusif</h4>
+                                <p class="text-gray-500 text-sm">Setiap desain dibuat khusus menyesuaikan kebutuhan dan
+                                    selera Anda.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div
+                                class="flex-shrink-0 w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center mt-1">
+                                <i class="fas fa-medal text-secondary"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-primary">Material Berkualitas</h4>
+                                <p class="text-gray-500 text-sm">Kami hanya menggunakan bahan terbaik untuk ketahanan
+                                    jangka panjang.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div
+                                class="flex-shrink-0 w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center mt-1">
+                                <i class="fas fa-clock text-secondary"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-primary">Tepat Waktu</h4>
+                                <p class="text-gray-500 text-sm">Pengerjaan profesional dengan manajemen waktu yang
+                                    terukur.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Footer -->
+    <footer id="contact" class="bg-primary text-white pt-20 pb-10">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div>
+                    <a href="#" class="text-3xl font-serif font-bold text-white mb-6 block">
+                        Interior<span class="text-secondary">Pku</span>.
+                    </a>
+                    <p class="text-gray-400 mb-6">
+                        Partner terpercaya untuk solusi desain interior dan furniture custom di Pekanbaru.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Tautan Cepat</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#home" class="hover:text-secondary transition">Beranda</a></li>
+                        <li><a href="#about" class="hover:text-secondary transition">Tentang Kami</a></li>
+                        <li><a href="#services" class="hover:text-secondary transition">Layanan</a></li>
+                        <li><a href="#portfolio" class="hover:text-secondary transition">Portofolio</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Hubungi Kami</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-secondary"></i>
+                            <span>Jl. Jend. Sudirman No. 123, Pekanbaru, Riau</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-secondary"></i>
+                            <span>+62 812-3456-7890</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-secondary"></i>
+                            <span>info@interiorpku.com</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- CTA -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Konsultasi Sekarang</h4>
+                    <p class="text-gray-400 mb-4">Siap mewujudkan ruangan impian Anda? Hubungi kami untuk konsultasi
+                        gratis.</p>
+                    <a href="https://wa.me/628876933363" target="_blank"
+                        class="inline-flex items-center justify-center w-full px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-bold">
+                        <i class="fab fa-whatsapp mr-2 text-xl"></i> Chat via WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2024 Jasa Interior Pekanbaru. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/628876933363" target="_blank"
+        class="fixed bottom-6 right-6 z-50 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 hover:scale-110 transition duration-300 animate-bounce">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+</body>
+
+</html>
